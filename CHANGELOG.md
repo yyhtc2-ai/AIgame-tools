@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.7 · 2026-12-07
+
+- 通用 PlayMode 新增 `e2e run-orders`，逐项执行清单中的用例。多订单配置逐笔核对金额、奖励、订单事实、回执和限购余额，并支持奖励面板复用按钮。[Issue #4](https://github.com/yyhtc2-ai/AIgame-tools/issues/4)
+- 本机 Unity Editor 以两个隔离账号各模拟购买 3 笔圣诞礼包，每笔 30.00 USD、1000 金币。超限、跨日、重登与账号隔离通过，随包 75 项回归通过。[1.0.7 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.7)
+
 ## 1.0.6 · 2026-12-07
 
 - 冷启动诊断保留正在进行的导入阶段。PlayMode 应答失联时按同一工程、PID 和创建时间重连，模拟支付应答失联时复查订单与到账结果。[Issue #2](https://github.com/yyhtc2-ai/AIgame-tools/issues/2)

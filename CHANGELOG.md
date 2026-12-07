@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.8 · 2026-12-07
+
+- Windows 后台 Preview 设置固定的 1080×1920 Game View 渲染目标，并回读 Screen、UIRoot、UI 相机和图层遮罩。[Issue #7](https://github.com/yyhtc2-ai/AIgame-tools/issues/7)
+- 本机私有桌面在同一 Unity 进程及小窗口中由 1008×708 恢复到原生 1080×1920。主界面与设置截图尺寸、按钮射线和实际设置点击通过，随包 76 项回归通过。[1.0.8 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.8)
+
 ## 1.0.7 · 2026-12-07
 
 - 通用 PlayMode 新增 `e2e run-orders`，逐项执行清单中的用例。多订单配置逐笔核对金额、奖励、订单事实、回执和限购余额，并支持奖励面板复用按钮。[Issue #4](https://github.com/yyhtc2-ai/AIgame-tools/issues/4)

@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.6 · 2026-12-07
+
+- 冷启动诊断保留正在进行的导入阶段。PlayMode 应答失联时按同一工程、PID 和创建时间重连，模拟支付应答失联时复查订单与到账结果。[Issue #2](https://github.com/yyhtc2-ai/AIgame-tools/issues/2)
+- 本机 Unity 实测初始等待到期后续接同一进程，以及 PlayMode 应答失联后的状态恢复。启动故障与模拟支付回放通过，随包 71 项回归通过。[1.0.6 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.6)
+
 ## 1.0.5 · 2026-12-07
 
 - 独立 Preview 支持封存的 Gift、GameController、Drop 和测试 Iap 批次。装载前核对配置来源、既有行和测试商品，预热会检查 Unity 已编译补充输入包。[Issue #3](https://github.com/yyhtc2-ai/AIgame-tools/issues/3)

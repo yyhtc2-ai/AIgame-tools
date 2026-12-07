@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.4 · 2026-12-07
+
+- Windows 后台 Preview 在 MCP 就绪前支持受管中断。恢复会归档该副本的资产索引，保留依赖包缓存，并核对新实例身份。[Issue #1](https://github.com/yyhtc2-ai/AIgame-tools/issues/1)
+- 本机 Codex 安装两份原样发布包。Unity 实测拒绝未授权目标、受管退出、同副本重连及正常关闭，随包 67 项回归通过。[1.0.4 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.4)
+
 ## 1.0.3 · 2026-12-07
 
 - 工作簿合并后校验单元格，按业务主键核对已有导出行。只允许新增的页签会拒绝已占用主键，诊断可定位错误枚举和缺失旧值。[Issue #6](https://github.com/yyhtc2-ai/AIgame-tools/issues/6)

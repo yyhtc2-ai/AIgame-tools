@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.12 · 2026-12-07
+
+- 截图的只读探针会等待未就绪的渲染状态，持续异常时返回 Canvas、相机和图层诊断。 [Issue #11](https://github.com/yyhtc2-ai/AIgame-tools/issues/11)
+- Windows 安装包通过预检和 83 项回归，本次回归覆盖稳定命中与持续异常。 [1.0.12 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.12)
+
 ## 1.0.11 · 2026-12-07
 
 - 识别第二种明确的 Unity 实例选择拒绝并重新发现同一工程。保留工程核对和含糊应答的处理边界。 [Issue #10](https://github.com/yyhtc2-ai/AIgame-tools/issues/10)

@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.11 · 2026-12-07
+
+- 识别第二种明确的 Unity 实例选择拒绝并重新发现同一工程。保留工程核对和含糊应答的处理边界。 [Issue #10](https://github.com/yyhtc2-ai/AIgame-tools/issues/10)
+- 本机安装包通过预检和 82 项回归。 [1.0.11 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.11)
+
 ## 1.0.10 · 2026-12-07
 
 - 单笔模拟购买按封存商品价格或显式用例金额核对回执，与多笔用例共用金额断言。 [Issue #9](https://github.com/yyhtc2-ai/AIgame-tools/issues/9)

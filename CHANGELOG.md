@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.5 · 2026-12-07
+
+- 独立 Preview 支持封存的 Gift、GameController、Drop 和测试 Iap 批次。装载前核对配置来源、既有行和测试商品，预热会检查 Unity 已编译补充输入包。[Issue #3](https://github.com/yyhtc2-ai/AIgame-tools/issues/3)
+- 本机 Codex 从团队安装包安装并核对两份发布 ZIP。Unity 逐条读回 8 张表，通过只读预检并拒绝写入请求，随包 69 项回归通过。[1.0.5 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.5)
+
 ## 1.0.4 · 2026-12-07
 
 - Windows 后台 Preview 在 MCP 就绪前支持受管中断。恢复会归档该副本的资产索引，保留依赖包缓存，并核对新实例身份。[Issue #1](https://github.com/yyhtc2-ai/AIgame-tools/issues/1)

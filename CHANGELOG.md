@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.16 · 2026-12-07
+
+- Binder 生成及 PlayMode 验收前检查礼包和入口预制体已配置的 Image 精灵与 RawImage 纹理。无法解析时报告预制体、节点和字段。 [Issue #15](https://github.com/yyhtc2-ai/AIgame-tools/issues/15)
+- Windows 完成 85 项 Python 回归。Unity 2022.3.62f3c1 在独立 Preview 复现白块和六处丢失引用，恢复原美术及运行时奖励图标绑定后，入口和三张原生弹窗中对应控件均恢复。 [1.0.16 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.16)
+
 ## 1.0.15 · 2026-12-07
 
 - 新增 qa-coverage，可从安装包生成 Python 语句和分支覆盖率及用例数。 [Issue #14](https://github.com/yyhtc2-ai/AIgame-tools/issues/14)

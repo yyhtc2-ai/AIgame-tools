@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.14 · 2026-12-07
+
+- 新增 reading-plan，按阶段和专题列出随包指南及 UTF-8 字节数。 [Issue #13](https://github.com/yyhtc2-ai/AIgame-tools/issues/13)
+- 本机验证导表实现场景列出 5 个文件、33,630 字节，85 项回归通过。 [1.0.14 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.14)
+
 ## 1.0.13 · 2026-12-07
 
 - 两份插件清单均使用 AIgame-tools 官方仓库作为项目首页。 [Issue #12](https://github.com/yyhtc2-ai/AIgame-tools/issues/12)

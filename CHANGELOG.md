@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.10 · 2026-12-07
+
+- 单笔模拟购买按封存商品价格或显式用例金额核对回执，与多笔用例共用金额断言。 [Issue #9](https://github.com/yyhtc2-ai/AIgame-tools/issues/9)
+- 已安装的 Windows 包通过项目预检及 79 项 Python 回归。 [1.0.10 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.10)
+
 ## 1.0.9 · 2026-12-07
 
 - 通用 PlayMode 在等待入口前检查礼包是否已成功装配，并报告礼包 ID、周期 ID、配置起止秒、装配副本及字段错误。[Issue #8](https://github.com/yyhtc2-ai/AIgame-tools/issues/8)

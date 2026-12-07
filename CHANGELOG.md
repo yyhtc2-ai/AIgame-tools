@@ -3,7 +3,7 @@
 ## 1.0.4 · 2026-12-07
 
 - Windows 后台 Preview 在 MCP 就绪前支持受管中断。恢复会归档该副本的资产索引，保留依赖包缓存，并核对新实例身份。[Issue #1](https://github.com/yyhtc2-ai/AIgame-tools/issues/1)
-- 本机 Codex 安装两份原样发布包。Unity 实测拒绝未授权目标、受管退出、同副本重连及正常关闭，随包 67 项回归通过。[1.0.4 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.4)
+- 本机 Codex 从团队安装包安装，并逐文件核对安装缓存与两份发布 ZIP。Unity 实测拒绝未授权目标、受管退出、同副本重连及正常关闭，随包 67 项回归通过。[1.0.4 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.4)
 
 ## 1.0.3 · 2026-12-07
 

@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.15 · 2026-12-07
+
+- 新增 qa-coverage，可从安装包生成 Python 语句和分支覆盖率及用例数。 [Issue #14](https://github.com/yyhtc2-ai/AIgame-tools/issues/14)
+- 本机完成 85 项回归并实际生成报告，语句覆盖 43.52%，分支覆盖 38.36%。 [1.0.15 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.15)
+
 ## 1.0.14 · 2026-12-07
 
 - 新增 reading-plan，按阶段和专题列出随包指南及 UTF-8 字节数。 [Issue #13](https://github.com/yyhtc2-ai/AIgame-tools/issues/13)

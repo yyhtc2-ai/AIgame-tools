@@ -1,5 +1,10 @@
 # Game01 礼包开发工具集版本日志
 
+## 1.0.9 · 2026-12-07
+
+- 通用 PlayMode 在等待入口前检查礼包是否已成功装配，并报告礼包 ID、周期 ID、配置起止秒、装配副本及字段错误。[Issue #8](https://github.com/yyhtc2-ai/AIgame-tools/issues/8)
+- 本机 Unity 验证了合法时窗、漏传 UTC 字段、缺失结束时间、起止相等及相邻有效礼包保留。77 项自动回归通过。[1.0.9 发布包](https://github.com/yyhtc2-ai/AIgame-tools/releases/tag/game01-gift-v1.0.9)
+
 ## 1.0.8 · 2026-12-07
 
 - Windows 后台 Preview 设置固定的 1080×1920 Game View 渲染目标，并回读 Screen、UIRoot、UI 相机和图层遮罩。[Issue #7](https://github.com/yyhtc2-ai/AIgame-tools/issues/7)
